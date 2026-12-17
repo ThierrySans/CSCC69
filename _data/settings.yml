@@ -12,7 +12,7 @@ instructor:
   name: Thierry Sans
   website: https://thierrysans.github.io/
   hours: Fri 10-11 AM
-  location: HL-B101
+  location:  IA-4124
   contact: Piazza only (no email)
 
 # https://www.fingerlakesbmw.org/main/flobfuscate.php
@@ -25,7 +25,7 @@ assistants:
 timings:
     - section: LEC01
       time: Fri 11 AM - 1 PM
-      location: IC 130
+      location: HL-B101
       instructor: Thierry
     - section: TUT01
       time: Thu 1-2 PM
