@@ -89,99 +89,93 @@ A mark of **at least 50% on the final exam** is required to pass the course. If 
 
 ## Submission and Grading Policy
 
-For each project, the student or the team will be required to submit the code to the Github repository through Github classroom. 
+### Team submissions
 
-The instructor reserves the right to assign different grades to each of the team members based on their individual contributions made to Github repository. 
+Submit each project through your team's Classroom 50 repository. Unless the project handout identifies a task as individual, you may design, implement, test, and debug the solution together.
 
-For your work to be graded, it must meet the minimum standards of a professional computer scientist. **All** files required to build the program must be committed to the repository, and the program must work. Last minute difficulties with git can easily be avoided by ensuring all files are added to the repository well before the deadline, and that you know how to commit them. **Your submission may receive a grade of 0, if the code does not compile or does not execute properly.**
+Use your own GitHub account for your commits. Maintain a short `CONTRIBUTIONS.md` file in the repository describing what each member did and what you worked on together. Include design, pair programming, testing, debugging, and code review, even when only one person committed the changes. Before the deadline, each member must review the submission and confirm that the file accurately describes their contributions.
 
-Each team will have 4 late days which may be spent in units of one day and that can spread into 4 projects. Beyond those grace days, no late submissions will be accepted for any course work, and no make-up assignments will be provided for missed/poorly completed work. It is your responsibility to ensure that all work is completed on time and to the best of your ability.
+Commit all files needed to build and run your program. Test a fresh checkout before the deadline. **A submission that does not compile or run correctly may receive a mark of zero.**
 
-If an emergency arises that prevents you from being able to complete any piece of work, or attend an exam, contact the instructor immediately.
+### Individual assessment
 
-If a piece of work has been mis-marked or if you believe the rubric used to evaluate the work is not appropriate, you may request a re-mark. For a re-mark to succeed, you must clearly and concisely express what you believe was mis-marked. To request a re-mark, please contact your TA. Requests must be submitted *within 1 week* of the marks being returned.
+Team members normally receive the same project mark. The instructor may assign different marks based on each member's contributions and demonstrated understanding of the solution.
+
+You must be able to explain the team's overall design, how the components interact, and why the team made its main design decisions. You must also be able to explain, modify, and debug the code you wrote or developed jointly.
+
+The instructor may ask any team member to walk through the code or demonstrate a small change individually. The teaching team will consider the demonstration, the contribution statement, and the repository history together. Commit counts alone do not determine your mark.
+
+### Deadlines and re-mark requests
+
+Each team has **four late days** to share across the four projects. You may use them in whole-day increments. Once you have used all four days, late submissions will no longer be accepted. No make-up work is offered for missed or poorly completed projects.
+
+If an emergency prevents you from completing coursework or attending an exam, contact the instructor immediately.
+
+To request a re-mark, contact your TA **within one week** of receiving your mark. Identify the specific grading error or rubric criterion you are questioning and explain why you believe it should be reconsidered.
 
 ## AI Policy
 
-Operating systems are learned by designing, implementing, debugging, and reasoning about low-level code. In this course, the Pintos assignments are intended to develop your understanding of kernel threads, synchronization, system calls, user programs, virtual memory, file systems, and debugging in a realistic operating-system environment.
+The Pintos projects are designed to teach you how to design, implement, debug, and reason about an operating system. **You may use AI to help you learn. You and your teammates must design and implement the solution yourselves.** This policy applies to project code, tests, experiments, leaderboard submissions, and design documents.
 
-AI tools can be useful learning aids, but they can also complete large parts of the assignments without requiring you to understand the underlying ideas. For that reason, all code submitted for Pintos assignments must be written and understood by you and your team directly.
+### Permitted uses
 
-You may use AI tools for:
+You may ask AI tools to:
 
-- Asking high-level conceptual questions about operating systems.
-- Reviewing lecture concepts such as scheduling, synchronization, virtual memory, system calls, page tables, file systems, or race conditions.
-- Explaining compiler errors, linker errors, runtime crashes, kernel panics, assertion failures, or test output.
-- Understanding documentation, APIs, C syntax, GDB commands, Makefiles, or Pintos tooling.
-- Asking for debugging strategies, sanity checks, invariants, or test ideas.
-- Asking for feedback on code that you have already written, provided the AI does not rewrite or complete the implementation for you.
+- Explain operating system concepts, documentation, C syntax, APIs, or development tools.
+- Explain an error message, kernel panic, failed assertion, or test result.
+- Suggest debugging strategies, invariants to check, or test ideas.
+- Review code you have written and ask questions that help you identify problems yourself.
 
-You may not use AI tools to:
+For example, you may ask “What does this assertion mean?” or “What should I inspect when debugging a priority donation issue?”
 
-- Write, generate, or complete any part of an assignment implementation.
-- Fill in TODO sections or implement required Pintos functions.
-- Generate full functions, patches, diffs, or design-level solutions.
-- Convert assignment requirements directly into working code.
-- Refactor large parts of your code into a finished solution.
-- Debug by asking the AI to identify and fix the bug directly.
-- Use coding agents, automated editing tools, or AI autocomplete to modify assignment code.
-- Use AI to produce design-document answers that describe code or design decisions you did not make yourself.
+### Prohibited uses
 
-This applies to all Pintos assignments, tests, experiments, leaderboards, and design documents.
+You may not ask AI tools to:
 
-Each assignment repository will include an `AGENTS.md` file that describes how AI tools are allowed to interact with the repository. Students must not modify, remove, weaken, or bypass this file. When using an online chat interface such as ChatGPT, Claude, Gemini, or similar tools, students should paste the contents of `AGENTS.md` at the beginning of the conversation. The purpose of this file is to ensure that AI tools act like teaching assistants rather than solution generators.
+- Design a solution to a project requirement or produce an algorithm for you to implement.
+- Write, complete, rewrite, or refactor any part of your implementation or tests, including through patches, diffs, or autocomplete.
+- Locate a bug and supply the fix for you.
+- Write design document answers describing code or decisions you did not develop yourself or with your team.
 
-AI autocomplete must be disabled while working on assignment code. Non-AI autocomplete, such as completing variable names, function names, or editor snippets, is permitted.
+For example, you may not ask “How should I implement priority donation in Pintos?” or “Fix my system call handler.” **Understanding or rewriting an AI-generated solution does not make it permissible.**
 
-Coding agents such as Cursor Agent, Claude Code, Codex, Copilot Workspace, or similar tools must not be used to edit, generate, or complete Pintos assignment code. They may only be used in a read-only teaching mode consistent with the `AGENTS.md` file.
+### Tool settings
 
-Ask yourself whether a course instructor or teaching assistant would provide the same help in office hours.
+Disable AI autocomplete while working on project code. Conventional editor features such as variable and function name completion and non-AI snippets are permitted.
 
-Allowed:
+Each project repository includes an `AGENTS.md` file describing the permitted uses of AI. Do not modify, remove, weaken, or bypass it. When using a chat interface, paste its contents at the beginning of the conversation. Coding agents may be used only in a read-only teaching mode consistent with this policy. They may not edit or generate project code.
 
-- “Can you explain what a race condition is?”
-- “What does this assertion failure mean?”
-- “What should I inspect when debugging a priority-scheduling bug?”
-- “Can you explain how condition variables differ from semaphores?”
-- “Here is my code. Can you ask me questions that help me debug it?”
-
-Not allowed:
-
-- “Implement priority donation for me.”
-- “Write `process_wait()`.”
-- “Fix my system call handler.”
-- “Complete the page fault handler.”
-- “Generate code that passes the Pintos tests.”
-- “Here is the assignment handout. Give me the solution.”
-
-You are responsible for understanding every line of code and every design decision in your submission. If you use AI in a permitted way, you should still be able to explain your implementation, justify your design, and debug your code independently.
-
-Violations of this policy will be treated as academic misconduct under the course and university academic-integrity policies. If you are unsure whether a use of AI is permitted, ask the teaching staff before using it.
+If you are unsure whether a particular use is permitted, ask the teaching staff before using the tool.
 
 ## Academic Integrity
 
-You are expected to comply with the [Code of Behaviour on Academic Matters](http://www.governingcouncil.utoronto.ca/Assets/Governing+Council+Digital+Assets/Policies/PDF/ppjun011995.pdf). 
+You are expected to comply with the University's [Code of Behaviour on Academic Matters](https://governingcouncil.utoronto.ca/secretariat/policies/code-behaviour-academic-matters-0) and the AI Policy above.
 
-Assignment solutions must be prepared individually, except where an assignment handout allows working with a partner. Note that working with a partner may be restricted to just part of an assignment, such as programming task, whereas the rest of the assignment must be solved by an individual.
+### Collaboration and outside assistance
 
-You are fully responsible for the piece of work you submit to Github repository as your contribution to the project. 
+You may collaborate freely within your team on shared tasks. Complete any task designated as individual on your own.
 
-When the assignment handout allows you to use snippets of code from the web, you should cite the source in the source code. As a rule of thumb, any piece of code larger than 5 lines that has been copied and re-used as is or even slightly modified must be clearly referenced. However, any piece of code larger than 25 lines should not be re-used.
+With students outside your team, you may discuss course concepts, clarify project requirements, and troubleshoot the development environment. Do not exchange solutions, implementation strategies specific to the project, code, or answers to written questions.
 
-The use of AI tools is permitted only to the extent allowed by the AI policy described above.
+Use Piazza or office hours for project-specific help. Apart from the AI uses permitted above, do not seek project-specific assistance on other websites, in external forums, or in private chats outside your team. Use a private Piazza post if your question includes solution details.
 
-You may discuss projects with other students, for example to clarify the requirements of an project, to work through examples that help you understand the technology used for an project, or to learn how to configure your system to run a supporting piece of software used in an project. However, collaboration at the level of answering written questions or designing and writing code, is strictly forbidden. Written problems and programming projects must be answered, designed and coded by you alone, using the text, your own notes, and other texts and Web sources as aids.
+Do not consult existing project solutions, share your solution outside your team and the teaching staff, or make it publicly available, even after the course ends.
 
-Do not let other students look at your project solutions, since this can lead to copying. Remember you are in violation of the UTSC Academic Code whether you copy someone else's work or allow someone else to copy your work. These rules are meant to ensure that all students understand their solutions well enough to prepare the solutions themselves. If challenged you must be able to reproduce and explain your work.
+If a handout permits code snippets from the web, cite the source in a code comment for any snippet longer than five lines, even if you modify it. Do not reuse snippets longer than 25 lines. Citing a source does not authorize its use.
 
-You are not allowed to look at solutions available online and you are not allowed to make your solution publicly available online as well, even after the class term. 
+### Individual responsibility in team projects
 
-You are not allowed to ask for help outside of the course Piazza. Asking for help anywhere else online or in private chat groups (unless the private group chat was setup between the group members of the group project) will be considered as unauthorized help. 
+**You are responsible for your own conduct. A teammate's violation does not automatically make you responsible for that violation.** Your involvement will be considered individually, including what you knew or reasonably should have known and whether you helped commit or conceal the violation.
 
-The course staff reserves the right to use code and text analysis tools to compare your submission with others (including past/present submissions and others available online) to verify that no improper behavior has occurred.
+Review your team's work before submission. If you have reason to believe that a contribution violates course policy, contact the instructor privately as soon as possible, preferably before the deadline. If you discover the issue after submission, contact the instructor promptly. Explain what you observed. You do not need to investigate your teammate or prove that a violation occurred.
 
-Failure to comply with these guidelines is a serious academic offense. In past academic offense cases, the Associate Dean has imposed penalties for code violations that range from a mark of zero on plagiarized projects to academic suspension from the University.
+### Assessment and suspected misconduct
 
+The teaching staff may use code and text analysis tools to compare submissions with current and past coursework and publicly available material. Suspected offences will be handled under the University's Code of Behaviour on Academic Matters.
+
+If a teammate's conduct prevents a fair assessment of your work, the instructor may assess your contributions separately through a code walkthrough or a limited individual task covering the affected learning objectives. This assessment is an exception to the general rule on make-up work. Its purpose is to give you an opportunity to demonstrate what you learned without having to redo the entire project.
+
+Difficulty explaining code may affect your individual mark under the grading criteria above. On its own, it does not establish academic misconduct.
 
 ## Accessibility Needs
 
